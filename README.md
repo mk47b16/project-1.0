@@ -15,3 +15,5 @@ What you’ll build:
 → Visual markers for high-speed sections and braking zones
 
 Skills: Coordinate data and basic visualisation with Matplotlib.
+
+doing this using t3 code learning basics with codex and antigravity
